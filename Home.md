@@ -87,3 +87,11 @@ Teremos:
 ![image](https://cloud.githubusercontent.com/assets/14116020/24085746/0e64b480-0ce0-11e7-90a7-c4d87fa8e8a2.png)
 
 Se dermos um refresh para ver se funcionou, veremos que está tudo certo. O importante aqui é entender que o Meteor funciona através da decomposição dos componente.
+
+## SPA - Single page application
+
+Single Page Applications, ou SPA, é o nome que damos para aplicações web que estão "inteiras em basicamente uma página". Frameworks como o Meteor nos ajudam a criar esse tipo de aplicação. Essa ideia começou com o Google, e rapidamente se espalhou pelas empresas de TI. Atualmente, a maior parte das aplicações web 2.0 são SPA. Exemplos: Google Inbox, Facebook, Google Drive, Twitter, Instagram...
+
+## Helpers
+
+É por meio dos helpers que conseguimos devolver dados dinâmicos para nossas páginas, como por exemplo a lista de tarefas. Quando um helper é iniciado, inicia também uma Track de monitoramento, para quando houver uma mudança, o helper seja recarregado. Mas isso é assunto para o próximo capítulo! O Meteor usa um framework por debaixo dos panos chamado [Handlebars.js](http://handlebarsjs.com/) que cuida dos nossos helpers. A página do framework contém diversas dicas para aprimorar sua aplicação!
