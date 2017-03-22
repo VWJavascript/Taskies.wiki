@@ -7,3 +7,4 @@
 * [Removendo tarefas e mais eventos](removendo_tarefas_e_mais_eventos)
 * [Publish e Subscribe](publish_e_subscribe)
 * [Sistema de autenticação e login](sistema_de_autenticacao_e_login)
+* [Deploy da aplicação no cloud](deploy_da_aplicacao_no_cloud)
