@@ -6,3 +6,4 @@
 * [Adicionando tarefas e lidando com eventos](adicionando_tarefas_e_lidando_com_eventos)
 * [Removendo tarefas e mais eventos](removendo_tarefas_e_mais_eventos)
 * [Publish e Subscribe](publish_e_subscribe)
+* [Sistema de autenticação e login](sistema_de_autenticacao_e_login)
